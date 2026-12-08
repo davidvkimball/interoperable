@@ -42,3 +42,4 @@
 - [VT Code](https://github.com/vinhnx/vtcode): .md, .toml, .json, .jsonl, git, mcp, acp
 - [Writer Computer](https://writer.computer/): .md
 - [Yap](https://yap.tools/): mcp
+- [Zeku](https://zeku.dev/): .md, .mdx, .json, .yaml, git
